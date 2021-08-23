@@ -1,5 +1,3 @@
 After installing Unikko, and getting into a game, a watermark and coordinates should render on the screen. If Discord is running, it should recognize Unikko, and show it as playing. These are enabled by default, and can be toggled off with the ';toggle'-command.
 
 Running ';help' shows all the available commands. ';help <command>' can be typed for additional info on a specific command. Running a command that requires parameters without them will also show this additional info.
-
-Unikko creates a config file to /minecraft/config/Unikko upon first launch. The config file contains the values/states of Unikko's stuff (ex. position of watermark, is DiscordRPC on). Modules like HUD and dRPC can be toggled in-game, but the positions of HUD elements cannot at the moment. These values can be manually edited.

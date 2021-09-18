@@ -1,3 +1,3 @@
 After installing Unikko, and getting into a game, a watermark and coordinates should render on the screen. If Discord is running, it should recognize Unikko, and show it as playing. These are enabled by default, and can be toggled off with the ';toggle'-command.
 
-Running ';help' shows all the available commands. ';help <command>' can be typed for additional info on a specific command. Running a command that requires parameters without them will also show this additional info.
+Running ';help' shows all the available commands. Hovering the mouse cursor over a listed command shows additional info about it. Running a command that requires parameters without them will also show this additional info.
